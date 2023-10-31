@@ -1,7 +1,6 @@
 Welcome to the HDL_CuartoSemestre_e-commerce wiki!
 
 ¿Qué es Google Sheets?
-Empecemos con lo más básico e importante, ¿qué es Google Sheets? 🤔
 
 La hoja de cálculo de Google o Google Sheets es una app de hoja de cálculo online. Esta sirve para organizar y analizar una gran cantidad de datos, crear informes personalizados, automatizar cálculos, colaborar con diferentes equipos, etc. 
 
@@ -9,28 +8,14 @@ Otra característica de esta herramienta es que se puede almacenar datos, hacer 
 
 Su principal diferencial es que esta hoja de cálculo está almacenada en la nube; misma que se podría trabajar por distintos usuarios en tiempo real, tan solo compartiendo el enlace del documento. 
 
-Como empezar en Google sheets
-
-Al hacer clic en la hoja de cálculo podrás ver una pantalla donde se mostrarán las diferentes opciones que tienes para crear un nuevo documento. Por ejemplo:
-
-Hoja de cálculo de Google en blanco. 
-Plantillas de Google Sheets.
-Galería de plantillas disponibles.
-Documentos de Google Sheets que has consultado recientemente.
-hoja de cálculo de Google Sheets
-
-
-Otra opción muy valiosa es transformar un archivo de Excel a Google Sheet. Para esto deberás ir a Google Drive y seleccionar la opción “nuevo” y luego “subir un archivo”. Así podrás hacer que las hojas de cálculo estén disponibles en esta aplicación. Sin tener que empezar desde cero. 
-
 ¿Cómo funciona Google Sheets?
-Para saber exactamente cómo funciona Google Sheets debes conocer y aplicar estos tres puntos claves:
 
 Paso 1: Crear una hoja de cálculo
-Este punto lo hablamos en el punto anterior. Pero es importante que sepas cómo crear un documento desde cero. Para ejecutarlo de forma sencilla deberás:
 
 Abrir la pantalla principal de hojas de cálculo en sheets.google.com.
 Seleccionar la opción “nuevo +” para abrir un documento nuevo.
 Otra opción es crear directamente una hoja de cálculo nueva con la siguiente URL: sheets.google.com/create.
+
 Paso 2: Editar el Google Sheet y darle un formato
 Con las hojas de cálculo de Google podrás agregar o editar textos, números, fórmulas y funciones, o si lo necesitas, aplicarle un formato. Así como lo harías en otras herramientas similares. 
 
